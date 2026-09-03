@@ -83,15 +83,27 @@ Hello! I'm **Nam Hoai**, an AI Engineer and Full-Stack Developer from Vietnam. I
 
 <br />
 
-## GitHub activity
+## Current focus
+
+<table>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <h3>🧠 AI Products</h3>
+      <p>Useful AI experiences with clear, human-centered interfaces.</p>
+    </td>
+    <td width="34%" align="center" valign="top">
+      <h3>✨ Creative Frontend</h3>
+      <p>Responsive interfaces with purposeful motion and strong visual detail.</p>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <h3>🛠️ Practical Tools</h3>
+      <p>Software that solves real problems and feels effortless to use.</p>
+    </td>
+  </tr>
+</table>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=hndzgit&show_icons=true&hide_border=true&bg_color=00000000&title_color=C1FF12&text_color=CBD5E1&icon_color=F76CFE&ring_color=8B5CF6" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hndzgit&layout=compact&langs_count=8&hide_border=true&bg_color=00000000&title_color=C1FF12&text_color=CBD5E1" alt="Most used languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=hndzgit&bg_color=00000000&color=C1FF12&line=F76CFE&point=FFFFFF&area=true&hide_border=true" alt="Contribution activity graph" width="100%" />
+  <em>I care about the details people can feel: speed, clarity, motion, and reliability.</em>
 </p>
 
 <br />
