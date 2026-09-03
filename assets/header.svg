@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Nam Hoai — AI Engineer and Full-Stack Developer</title>
+  <desc id="desc">Dark neon developer profile banner with magenta, violet, and lime accents.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#030305"/>
+      <stop offset="0.55" stop-color="#090d1a"/>
+      <stop offset="1" stop-color="#11152a"/>
+    </linearGradient>
+    <linearGradient id="neon" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f76cfe"/>
+      <stop offset="0.5" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#c1ff12"/>
+    </linearGradient>
+    <radialGradient id="pinkGlow">
+      <stop offset="0" stop-color="#f76cfe" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#f76cfe" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="limeGlow">
+      <stop offset="0" stop-color="#c1ff12" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#c1ff12" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M 34 0 L 0 0 0 34" fill="none" stroke="#94a3b8" stroke-width="1" opacity="0.12"/>
+    </pattern>
+    <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="frame">
+      <rect x="12" y="12" width="1176" height="336" rx="28"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect x="12" y="12" width="1176" height="336" rx="28" fill="url(#bg)"/>
+    <rect x="12" y="12" width="1176" height="336" rx="28" fill="url(#grid)"/>
+    <circle cx="110" cy="20" r="300" fill="url(#pinkGlow)"/>
+    <circle cx="1110" cy="330" r="330" fill="url(#limeGlow)"/>
+
+    <path d="M0 290 C240 220 380 390 620 292 C830 205 970 260 1210 155" fill="none" stroke="url(#neon)" stroke-width="2" opacity="0.42"/>
+    <path d="M0 304 C250 236 390 402 630 305 C842 220 985 272 1210 170" fill="none" stroke="url(#neon)" stroke-width="1" opacity="0.18"/>
+
+    <g transform="translate(825 55)">
+      <rect width="305" height="238" rx="22" fill="#080b15" stroke="#ffffff" stroke-opacity="0.13"/>
+      <rect x="1" y="1" width="303" height="36" rx="21" fill="#ffffff" fill-opacity="0.035"/>
+      <circle cx="22" cy="19" r="4" fill="#f76cfe"/>
+      <circle cx="38" cy="19" r="4" fill="#8b5cf6"/>
+      <circle cx="54" cy="19" r="4" fill="#c1ff12"/>
+      <text x="24" y="76" fill="#64748b" font-family="Consolas, Menlo, monospace" font-size="13">01</text>
+      <text x="56" y="76" fill="#c1ff12" font-family="Consolas, Menlo, monospace" font-size="14">const</text>
+      <text x="106" y="76" fill="#e2e8f0" font-family="Consolas, Menlo, monospace" font-size="14">developer = {</text>
+      <text x="24" y="108" fill="#64748b" font-family="Consolas, Menlo, monospace" font-size="13">02</text>
+      <text x="75" y="108" fill="#f76cfe" font-family="Consolas, Menlo, monospace" font-size="14">focus:</text>
+      <text x="136" y="108" fill="#a5b4fc" font-family="Consolas, Menlo, monospace" font-size="14">"AI + Web"</text>
+      <text x="24" y="140" fill="#64748b" font-family="Consolas, Menlo, monospace" font-size="13">03</text>
+      <text x="75" y="140" fill="#f76cfe" font-family="Consolas, Menlo, monospace" font-size="14">craft:</text>
+      <text x="136" y="140" fill="#a5b4fc" font-family="Consolas, Menlo, monospace" font-size="14">"Clean UX"</text>
+      <text x="24" y="172" fill="#64748b" font-family="Consolas, Menlo, monospace" font-size="13">04</text>
+      <text x="75" y="172" fill="#f76cfe" font-family="Consolas, Menlo, monospace" font-size="14">status:</text>
+      <text x="145" y="172" fill="#a5b4fc" font-family="Consolas, Menlo, monospace" font-size="14">"Building"</text>
+      <text x="24" y="204" fill="#64748b" font-family="Consolas, Menlo, monospace" font-size="13">05</text>
+      <text x="56" y="204" fill="#e2e8f0" font-family="Consolas, Menlo, monospace" font-size="14">};</text>
+      <circle cx="270" cy="203" r="19" fill="none" stroke="url(#neon)" stroke-width="2" filter="url(#softGlow)"/>
+      <path d="M261 203 L268 210 L280 195" fill="none" stroke="#c1ff12" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <text x="70" y="82" fill="#c1ff12" font-family="Consolas, Menlo, monospace" font-size="18" font-weight="700" letter-spacing="4">AI • FULL-STACK • CREATIVE TECHNOLOGY</text>
+    <text x="66" y="178" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="72" font-weight="800" letter-spacing="2">NAM HOAI</text>
+    <rect x="70" y="198" width="485" height="4" rx="2" fill="url(#neon)" filter="url(#softGlow)"/>
+    <text x="70" y="242" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="27" font-weight="600">AI Engineer &amp; Full-Stack Developer</text>
+    <text x="70" y="282" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="17">Useful software. Thoughtful design. Clean code.</text>
+    <text x="70" y="318" fill="#64748b" font-family="Consolas, Menlo, monospace" font-size="12" letter-spacing="2">PORTFOLIO // NAMTH.ID.VN</text>
+  </g>
+
+  <rect x="12" y="12" width="1176" height="336" rx="28" fill="none" stroke="url(#neon)" stroke-width="2" opacity="0.62"/>
+</svg>
