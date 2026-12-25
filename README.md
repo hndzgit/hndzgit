@@ -17,17 +17,17 @@ Three small, playable experiments. Open a card to try it in the browser — no l
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://hndzgit.github.io/hndzgit/??game=runner#play"><img src="./assets/runner.svg" width="100%" alt="Play Signal Runner" /></a>
+      <a href="https://hndzgit.github.io/hndzgit/?game=runner#play"><img src="./assets/runner.svg" width="100%" alt="Play Signal Runner" /></a>
       <p>Collect signals, grow your trail and beat your best score.</p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://hndzgit.github.io/hndzgit/??game=debug#play"><img src="./assets/debug.svg" width="100%" alt="Play Debug Challenge" /></a>
+      <a href="https://hndzgit.github.io/hndzgit/?game=debug#play"><img src="./assets/debug.svg" width="100%" alt="Play Debug Challenge" /></a>
       <p>Solve five code puzzles and learn from instant feedback.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://hndzgit.github.io/hndzgit/??game=terminal#play"><img src="./assets/terminal.svg" width="100%" alt="Open Developer Terminal" /></a>
+      <a href="https://hndzgit.github.io/hndzgit/?game=terminal#play"><img src="./assets/terminal.svg" width="100%" alt="Open Developer Terminal" /></a>
       <p>Explore my profile using friendly simulated commands.</p>
     </td>
     <td width="50%" valign="middle" align="center">
