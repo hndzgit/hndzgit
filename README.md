@@ -10,6 +10,35 @@
 
 I'm **Nam Hoai**, an AI Engineer & Full-Stack Developer from Vietnam. I enjoy turning ambitious ideas into useful, well-crafted software — combining AI, practical engineering and thoughtful interfaces.
 
+## Interactive playground
+
+Three small, playable experiments. Open a card to try it in the browser — no login required.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://hndzgit.github.io/hndzgit/??game=runner#play"><img src="./assets/runner.svg" width="100%" alt="Play Signal Runner" /></a>
+      <p>Collect signals, grow your trail and beat your best score.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://hndzgit.github.io/hndzgit/??game=debug#play"><img src="./assets/debug.svg" width="100%" alt="Play Debug Challenge" /></a>
+      <p>Solve five code puzzles and learn from instant feedback.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://hndzgit.github.io/hndzgit/??game=terminal#play"><img src="./assets/terminal.svg" width="100%" alt="Open Developer Terminal" /></a>
+      <p>Explore my profile using friendly simulated commands.</p>
+    </td>
+    <td width="50%" valign="middle" align="center">
+      <h3>Inside the Lab</h3>
+      <p>Original mini-experiments built with browser-native technologies.</p>
+      <p><a href="https://hndzgit.github.io/hndzgit/"><strong>Open the Developer Lab ↗</strong></a></p>
+      <p><a href="./docs">Explore the source code</a></p>
+    </td>
+  </tr>
+</table>
+
 ## Selected work
 
 <table>
@@ -43,35 +72,6 @@ I'm **Nam Hoai**, an AI Engineer & Full-Stack Developer from Vietnam. I enjoy tu
       <p>An interactive Vietnamese crossword game that makes physics questions more engaging in the classroom.</p>
       <p><code>HTML</code> <code>CSS</code> <code>JavaScript</code></p>
       <a href="https://github.com/hndzgit/vatly"><strong>View project ↗</strong></a>
-    </td>
-  </tr>
-</table>
-
-## Interactive playground
-
-Three small, playable experiments. Open a card to try it in the browser — no login required.
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://hndzgit.github.io/hndzgit/?game=runner"><img src="./assets/runner.svg" width="100%" alt="Play Signal Runner" /></a>
-      <p>Collect signals, grow your trail and beat your best score.</p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://hndzgit.github.io/hndzgit/?game=debug"><img src="./assets/debug.svg" width="100%" alt="Play Debug Challenge" /></a>
-      <p>Solve five code puzzles and learn from instant feedback.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://hndzgit.github.io/hndzgit/?game=terminal"><img src="./assets/terminal.svg" width="100%" alt="Open Developer Terminal" /></a>
-      <p>Explore my profile using friendly simulated commands.</p>
-    </td>
-    <td width="50%" valign="middle" align="center">
-      <h3>Inside the Lab</h3>
-      <p>Original mini-experiments built with browser-native technologies.</p>
-      <p><a href="https://hndzgit.github.io/hndzgit/"><strong>Open the Developer Lab ↗</strong></a></p>
-      <p><a href="./docs">Explore the source code</a></p>
     </td>
   </tr>
 </table>
