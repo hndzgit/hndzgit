@@ -1,119 +1,97 @@
 <p align="center">
-  <img src="./assets/header.svg" alt="Nam Hoai — AI Engineer and Full-Stack Developer" width="100%" />
+  <a href="https://namth.id.vn"><img src="./assets/lab-header.svg" width="100%" alt="Nam Hoai — AI Engineer and Full-Stack Developer. Ideas. Built to be used." /></a>
 </p>
 
 <p align="center">
-  <a href="https://namth.id.vn">
-    <img src="https://img.shields.io/badge/PORTFOLIO-NAMTH.ID.VN-C1FF12?style=for-the-badge&labelColor=0B0F19" alt="Portfolio" />
-  </a>
-  <a href="https://github.com/hndzgit?tab=repositories">
-    <img src="https://img.shields.io/badge/EXPLORE-MY_PROJECTS-F76CFE?style=for-the-badge&labelColor=0B0F19" alt="Projects" />
-  </a>
+  <a href="https://namth.id.vn"><strong>Portfolio ↗</strong></a> &nbsp;·&nbsp;
+  <a href="https://hndzgit.github.io/hndzgit/"><strong>Developer Lab ↗</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/hndzgit?tab=repositories"><strong>Repositories ↗</strong></a>
 </p>
 
-<p align="center">
-  <strong>Building at the intersection of AI, full-stack development, and thoughtful product design.</strong>
-</p>
+I'm **Nam Hoai**, an AI Engineer & Full-Stack Developer from Vietnam. I enjoy turning ambitious ideas into useful, well-crafted software — combining AI, practical engineering and thoughtful interfaces.
 
-<br />
-
-## About me
-
-Hello! I'm **Nam Hoai**, an AI Engineer and Full-Stack Developer from Vietnam. I enjoy turning ambitious ideas into useful products—combining clean interfaces, practical engineering, and AI-powered experiences.
-
-- 🤖 Building AI products and intelligent user experiences
-- 🎨 Crafting polished, interactive web interfaces
-- 🧠 Exploring productivity tools that help people focus
-- ⚡ Turning prototypes into working, usable software
-- 🌐 See the full experience at **[namth.id.vn](https://namth.id.vn)**
-
-<br />
-
-## Featured projects
+## Selected work
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3 align="center">🐱 Focus Pet Pro</h3>
-      <p align="center"><strong>Focus better. Rest smarter.</strong></p>
-      <p>A cross-platform desktop focus companion with configurable work/break cycles, strict mode, bilingual UI, and productivity statistics.</p>
-      <p><code>Python</code> <code>PyQt6</code> <code>Desktop App</code></p>
-      <p align="center"><a href="https://github.com/hndzgit/Focus-Pet-Pro"><strong>View project →</strong></a></p>
+      <h3>Focus Pet Pro</h3>
+      <p>Focus better. Rest smarter.</p>
+      <p>Cross-platform desktop focus companion with configurable work and break cycles, strict mode, bilingual UI and productivity statistics.</p>
+      <p><code>Python</code> <code>PyQt6</code> <code>Desktop</code></p>
+      <a href="https://github.com/hndzgit/Focus-Pet-Pro"><strong>View project ↗</strong></a>
     </td>
     <td width="50%" valign="top">
-      <h3 align="center">✨ Lumina Shopify</h3>
-      <p align="center"><strong>A luxury commerce experience.</strong></p>
-      <p>A high-end headless Shopify storefront with an integrated admin dashboard and immersive 3D product visualization.</p>
-      <p><code>Next.js</code> <code>TypeScript</code> <code>Shopify</code> <code>Three.js</code></p>
-      <p align="center"><a href="https://github.com/hndzgit/Shopify"><strong>View project →</strong></a></p>
+      <h3>Lumina Shopify</h3>
+      <p>Commerce with an immersive touch.</p>
+      <p>Headless Shopify storefront with an integrated admin dashboard and 3D product visualization.</p>
+      <p><code>Next.js</code> <code>TypeScript</code> <code>Three.js</code></p>
+      <a href="https://github.com/hndzgit/Shopify"><strong>View project ↗</strong></a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3 align="center">🤖 Gemini Chatbot</h3>
-      <p align="center"><strong>Simple conversations, elegant interface.</strong></p>
-      <p>A clean and responsive AI chat experience powered by the Gemini API, with clear conversation history and a focused UI.</p>
-      <p><code>React</code> <code>TypeScript</code> <code>Gemini API</code> <code>Vite</code></p>
-      <p align="center"><a href="https://github.com/hndzgit/AI-ChatBot-hndz"><strong>View project →</strong></a></p>
+      <h3>Gemini Chatbot</h3>
+      <p>A focused conversational AI experience.</p>
+      <p>Responsive Gemini-powered chat with a clean interface and conversation history.</p>
+      <p><code>React</code> <code>TypeScript</code> <code>Gemini API</code></p>
+      <a href="https://github.com/hndzgit/AI-ChatBot-hndz"><strong>View project ↗</strong></a>
     </td>
     <td width="50%" valign="top">
-      <h3 align="center">🧩 Physics Crossword</h3>
-      <p align="center"><strong>Learning physics through play.</strong></p>
-      <p>An interactive Vietnamese crossword game that turns physics questions into a colorful, engaging classroom experience.</p>
+      <h3>Physics Crossword</h3>
+      <p>Learn through play.</p>
+      <p>An interactive Vietnamese crossword game that makes physics questions more engaging in the classroom.</p>
       <p><code>HTML</code> <code>CSS</code> <code>JavaScript</code></p>
-      <p align="center"><a href="https://github.com/hndzgit/vatly"><strong>View project →</strong></a></p>
+      <a href="https://github.com/hndzgit/vatly"><strong>View project ↗</strong></a>
     </td>
   </tr>
 </table>
 
-<br />
+## Interactive playground
+
+Three small, playable experiments. Open a card to try it in the browser — no login required.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://hndzgit.github.io/hndzgit/?game=runner"><img src="./assets/runner.svg" width="100%" alt="Play Signal Runner" /></a>
+      <p>Collect signals, grow your trail and beat your best score.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://hndzgit.github.io/hndzgit/?game=debug"><img src="./assets/debug.svg" width="100%" alt="Play Debug Challenge" /></a>
+      <p>Solve five code puzzles and learn from instant feedback.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://hndzgit.github.io/hndzgit/?game=terminal"><img src="./assets/terminal.svg" width="100%" alt="Open Developer Terminal" /></a>
+      <p>Explore my profile using friendly simulated commands.</p>
+    </td>
+    <td width="50%" valign="middle" align="center">
+      <h3>Inside the Lab</h3>
+      <p>Original mini-experiments built with browser-native technologies.</p>
+      <p><a href="https://hndzgit.github.io/hndzgit/"><strong>Open the Developer Lab ↗</strong></a></p>
+      <p><a href="./docs">Explore the source code</a></p>
+    </td>
+  </tr>
+</table>
 
 ## Technology
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,ts,js,react,nextjs,html,css,tailwind,nodejs,git,github,vscode&theme=dark" alt="Technology stack" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini API" />
-  <img src="https://img.shields.io/badge/Shopify_API-7AB55C?style=flat-square&logo=shopify&logoColor=white" alt="Shopify API" />
-  <img src="https://img.shields.io/badge/PyQt6-41CD52?style=flat-square&logo=qt&logoColor=white" alt="PyQt6" />
-  <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js" />
-</p>
-
-<br />
+| Focus | Tools |
+| :--- | :--- |
+| AI & software | Python · Gemini API · PyQt6 |
+| Web development | TypeScript · JavaScript · React · Next.js · HTML · CSS · Tailwind CSS |
+| Interactive experiences | Three.js · browser APIs |
+| Engineering workflow | Git · GitHub · Node.js · VS Code |
 
 ## Current focus
 
-<table>
-  <tr>
-    <td width="33%" align="center" valign="top">
-      <h3>🧠 AI Products</h3>
-      <p>Useful AI experiences with clear, human-centered interfaces.</p>
-    </td>
-    <td width="34%" align="center" valign="top">
-      <h3>✨ Creative Frontend</h3>
-      <p>Responsive interfaces with purposeful motion and strong visual detail.</p>
-    </td>
-    <td width="33%" align="center" valign="top">
-      <h3>🛠️ Practical Tools</h3>
-      <p>Software that solves real problems and feels effortless to use.</p>
-    </td>
-  </tr>
-</table>
-
-<p align="center">
-  <em>I care about the details people can feel: speed, clarity, motion, and reliability.</em>
-</p>
-
-<br />
+- **AI products** — useful intelligent experiences with human-centered interfaces.
+- **Creative frontend** — responsive interfaces with purposeful motion and interaction.
+- **Practical tools** — turning ideas into reliable software people can use.
 
 ---
 
-<p align="center">
-  <strong>Design with purpose · Build with curiosity · Ship with care</strong>
-</p>
-
-<p align="center">
-  <sub>Thanks for visiting. Explore the projects, follow the progress, and come back for what's next.</sub>
-</p>
+<p align="center"><strong>Design with purpose. Build with curiosity. Ship with care.</strong></p>
+<p align="center"><a href="https://namth.id.vn">namth.id.vn</a> · <a href="https://github.com/hndzgit">github.com/hndzgit</a></p>

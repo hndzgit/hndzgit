@@ -1,0 +1,14 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {newRun,spawn,step,turn,challenges,terminal,SIZE} from './engine.mjs';
+test('spawn never overlaps trail',()=>{const s=newRun(()=>0);assert(!s.trail.some(p=>p.join()===s.target.join()))});
+test('reverse direction rejected',()=>{assert.equal(turn(newRun(),'left'),'right')});
+test('game ticks only while running',()=>{const s=newRun();assert.equal(step(s),s)});
+test('move forward',()=>{const s={...newRun(),target:[0,0],status:'running'};assert.deepEqual(step(s).trail[0],[8,7])});
+test('score and grow on target',()=>{const s={...newRun(),target:[8,7],status:'running'};const n=step(s,'right',()=>0);assert.equal(n.score,10);assert.equal(n.trail.length,4)});
+test('edge collision ends run',()=>{const s={...newRun(),trail:[[SIZE-1,7],[SIZE-2,7]],status:'running'};assert.equal(step(s).status,'lost')});
+test('body collision ends run',()=>{const s={...newRun(),trail:[[7,7],[7,8],[8,8],[8,7],[9,7]],dir:'up',target:[0,0],status:'running'};assert.equal(step(s,'right').status,'lost')});
+test('moving into vacated tail allowed',()=>{const s={...newRun(),trail:[[7,7],[7,8],[8,8],[8,7]],dir:'up',target:[0,0],status:'running'};assert.equal(step(s,'right').status,'running')});
+test('full board has no target',()=>{assert.equal(spawn(Array.from({length:SIZE*SIZE},(_,i)=>[i%SIZE,Math.floor(i/SIZE)])),null)});
+test('five valid challenges',()=>{assert.equal(challenges.length,5);for(const q of challenges){assert(q.choices[q.answer]);assert(q.why)}});
+test('terminal known and unknown commands',()=>{assert.match(terminal(' HELP '),/Commands/);assert.match(terminal('about'),/Nam Hoai/);assert.match(terminal('rm -rf'),/Unknown/);assert.equal(terminal('clear'),'')});
